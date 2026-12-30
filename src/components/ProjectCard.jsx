@@ -1,3 +1,4 @@
+
 function ProjectCard({ project, index }) {
   const isReversed = index % 2 === 1
 
@@ -13,6 +14,7 @@ function ProjectCard({ project, index }) {
           <img
             src={project.image}
             alt={`${project.title} project preview`}
+            loading="lazy"
             className="h-full max-h-[360px] w-full rounded-xl object-cover"
           />
         ) : (
@@ -83,7 +85,7 @@ function ProjectCard({ project, index }) {
           <a
             href={project.github}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="text-sm font-medium text-cyan-400 transition hover:text-cyan-300"
           >
             GitHub →
@@ -92,7 +94,7 @@ function ProjectCard({ project, index }) {
           <a
             href={project.live}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="text-sm font-medium text-gray-400 transition hover:text-white"
           >
             Live Demo →

@@ -4,12 +4,16 @@ const skills = [
     items: ['C', 'C++', 'JavaScript'],
   },
   {
-    category: 'Web Technologies',
-    items: ['HTML', 'CSS', 'React.js', 'Node.js', 'Express.js'],
+    category: 'Frontend Development',
+    items: ['HTML', 'CSS', 'React.js'],
   },
   {
-    category: 'Databases',
-    items: ['MongoDB', 'SQL', 'MySQL'],
+    category: 'Backend Development',
+    items: ['Node.js', 'Express.js', 'REST APIs', 'JWT Authentication'],
+  },
+  {
+    category: 'Databases & Query Languages',
+    items: ['SQL', 'MySQL', 'MongoDB'],
   },
   {
     category: 'Core CS',
@@ -22,8 +26,16 @@ const skills = [
     ],
   },
   {
-    category: 'Tools & Technologies',
-    items: ['Git', 'GitHub', 'REST API', 'JWT', 'Postman'],
+    category: 'Tools & Platforms',
+    items: [
+      'Git',
+      'GitHub',
+      'VS Code',
+      'Postman',
+      'Thunder Client',
+      'Vercel',
+      'Render',
+    ],
   },
 ]
 

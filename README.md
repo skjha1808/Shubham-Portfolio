@@ -1,6 +1,7 @@
+
 # Shubham Kumar — Developer Portfolio
 
-A personal developer portfolio built with React, Vite, and Tailwind CSS to showcase my projects, skills, and experience.
+A personal developer portfolio built with React, Vite, and Tailwind CSS to showcase my technical skills, projects, and development experience.
 
 ## 🌐 Live Portfolio
 
@@ -15,27 +16,27 @@ A personal developer portfolio built with React, Vite, and Tailwind CSS to showc
 
 ## ✨ Features
 
-- Responsive design
+- Responsive design for different screen sizes
 - About section
-- Skills showcase
-- Project showcase
-- Live project and GitHub links
+- Technical skills showcase
+- Featured projects with key highlights
+- GitHub repositories and live project links
 - Resume download
 - Contact section
-- Smooth navigation
+- Smooth section navigation
 
 ## 🚀 Featured Projects
 
 ### Placement Tracker
 
-A MERN-stack placement management system for managing placement activities, applications, companies, resumes, notifications, and AI-powered resume analysis.
+A MERN-stack placement management platform that helps students manage placement applications, explore company opportunities, upload resumes, and receive in-app notifications. It also integrates Google Gemini API for AI-powered resume analysis and job-description matching.
 
 - [GitHub Repository](https://github.com/skjha1808/Placement-Tracker)
 - [Live Demo](https://placement-tracker-skjha-dev.vercel.app/)
 
 ### EduSafe-360
 
-A student safety platform focused on campus monitoring, emergency assistance, risk awareness, and automated communication.
+A student safety management platform featuring role-based authentication, real-time location tracking, geofencing alerts, emergency routing, and a rule-based safety chatbot with live weather and location-risk lookup.
 
 - [GitHub Repository](https://github.com/skjha1808/EduSafe-360)
 - [Live Demo](https://edusafe-360.onrender.com/)
@@ -44,45 +45,59 @@ A student safety platform focused on campus monitoring, emergency assistance, ri
 
 ### Clone the repository
 
-    git clone https://github.com/skjha1808/Shubham-Portfolio.git
+```bash
+git clone https://github.com/skjha1808/Shubham-Portfolio.git
+```
 
-### Navigate to the project
+### Navigate to the project directory
 
-    cd Shubham-Portfolio
+```bash
+cd Shubham-Portfolio
+```
 
 ### Install dependencies
 
-    npm install
+```bash
+npm install
+```
 
 ### Start the development server
 
-    npm run dev
+```bash
+npm run dev
+```
 
 ## 🏗️ Build
 
-    npm run build
+To create a production build:
+
+```bash
+npm run build
+```
 
 ## 📁 Project Structure
 
-    Shubham-Portfolio/
-    ├── public/
-    │   ├── favicon.svg
-    │   ├── icons.svg
-    │   └── resume.pdf
-    │
-    ├── src/
-    │   ├── assets/
-    │   ├── components/
-    │   ├── data/
-    │   ├── sections/
-    │   ├── App.jsx
-    │   ├── index.css
-    │   └── main.jsx
-    │
-    ├── index.html
-    ├── package.json
-    ├── vite.config.js
-    └── README.md
+```text
+Shubham-Portfolio/
+├── public/
+│   ├── favicon.svg
+│   ├── icons.svg
+│   └── resume.pdf
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   ├── sections/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
 
 ## 📫 Connect
 

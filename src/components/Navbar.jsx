@@ -46,6 +46,7 @@ function Navbar() {
           className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-gray-300 transition hover:border-cyan-400/40 hover:text-cyan-400 md:hidden"
           aria-label="Toggle navigation menu"
           aria-expanded={isMenuOpen}
+          aria-controls="mobile-navigation"
         >
           <span className="text-xl">
             {isMenuOpen ? '✕' : '☰'}
@@ -55,7 +56,10 @@ function Navbar() {
 
       {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="border-t border-white/10 bg-black/95 px-6 py-5 md:hidden">
+        <div
+          id="mobile-navigation"
+          className="border-t border-white/10 bg-black/95 px-6 py-5 md:hidden"
+        >
           <div className="flex flex-col gap-5">
             {navLinks.map((link) => (
               <a

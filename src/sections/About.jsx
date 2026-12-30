@@ -1,17 +1,21 @@
+import profile from '../data/profile'
+
 function About() {
   const focusAreas = [
     'C++',
     'JavaScript',
-    'React',
+    'React.js',
     'Node.js',
+    'Express.js',
     'MongoDB',
+    'MySQL',
     'REST APIs',
   ]
 
   const interests = [
     'Backend Development',
-    'API Design',
-    'Database Systems',
+    'API Development',
+    'Database Management',
     'Software Engineering',
   ]
 
@@ -26,12 +30,13 @@ function About() {
           Building practical software with a backend mindset.
         </h2>
 
-        <div className="mt-8 max-w-4xl">
+        <div className="mt-8">
           <p className="text-lg leading-8 text-gray-400">
-            Hi, I'm Shubham Kumar, a final-year Information Technology
-            student and MERN-stack developer focused on building practical
-            web applications and solving real-world problems through
-            software.
+            Hi, I'm {profile.name}, a {profile.degree} student at
+            {` ${profile.college}`} with a CGPA of {profile.cgpa}.
+            I focus on backend development and MERN-stack technologies,
+            building practical web applications and solving
+            real-world problems through software.
           </p>
 
           <div className="mt-6 flex flex-wrap gap-3">
@@ -46,11 +51,12 @@ function About() {
           </div>
 
           <p className="mt-7 text-lg leading-8 text-gray-400">
-            I enjoy working across the full stack while paying particular
-            attention to backend development, database design, and
-            maintainable code. My problem-solving practice in Data
-            Structures and Algorithms also helps me approach development
-            with a focus on efficiency and reliability.
+            Through projects like Placement Tracker and EduSafe-360,
+            I have gained practical experience in developing web
+            applications, working with REST APIs, and managing
+            databases. I also regularly practice Data Structures
+            and Algorithms to strengthen my problem-solving skills
+            and write efficient code.
           </p>
 
           <div className="mt-12">

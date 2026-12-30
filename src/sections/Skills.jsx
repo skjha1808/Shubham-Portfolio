@@ -12,7 +12,7 @@ function Skills() {
           Technologies I work with.
         </h2>
 
-        <p className="mt-4 max-w-2xl text-base leading-7 text-gray-400">
+        <p className="mt-4 text-base leading-7 text-gray-400">
           A collection of technologies and computer science fundamentals
           I use to build and understand full-stack applications.
         </p>

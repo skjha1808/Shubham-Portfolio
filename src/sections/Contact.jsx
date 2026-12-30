@@ -9,11 +9,11 @@ function Contact() {
 
           <div className="mt-5 grid gap-10 md:grid-cols-[1.5fr_1fr] md:items-end">
             <div>
-              <h2 className="max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl">
+              <h2 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
                 Let's build something useful.
               </h2>
 
-              <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-400">
+              <p className="mt-5 text-lg leading-8 text-gray-400">
                 I'm open to discussing software development, backend
                 engineering, projects, and new opportunities.
               </p>

@@ -13,7 +13,7 @@ function Projects() {
           Things I've built.
         </h2>
 
-        <p className="mt-5 max-w-3xl text-lg leading-8 text-gray-400">
+        <p className="mt-5 text-lg leading-8 text-gray-400">
           A selection of projects where I have applied full-stack development,
           backend engineering, and problem-solving skills.
         </p>

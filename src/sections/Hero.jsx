@@ -1,3 +1,5 @@
+import profile from '../data/profile'
+
 function Hero() {
   return (
     <section
@@ -11,7 +13,7 @@ function Hero() {
       />
 
       <div className="mx-auto grid w-full max-w-6xl items-center gap-16 lg:grid-cols-[1.15fr_0.85fr]">
-        
+
         {/* Left Content */}
         <div>
           <p className="mb-5 text-lg font-medium text-cyan-400">
@@ -19,17 +21,17 @@ function Hero() {
           </p>
 
           <h1 className="text-5xl font-bold tracking-tight text-white sm:text-6xl lg:text-7xl">
-            Shubham Kumar
+            {profile.name}
           </h1>
 
           <h2 className="mt-5 text-2xl font-semibold text-gray-300 sm:text-3xl">
-            MERN-Stack Developer
+            {profile.role}
           </h2>
 
           <p className="mt-7 max-w-2xl text-lg leading-8 text-gray-400">
             I build full-stack web applications with a focus on
-            backend development, practical problem-solving, and
-            clean, maintainable code.
+            backend development, REST APIs, database management,
+            and clean, maintainable code.
           </p>
 
           {/* Buttons */}
@@ -55,7 +57,7 @@ function Hero() {
         {/* Right Developer Card */}
         <div className="hidden justify-center lg:flex">
           <div className="relative h-[420px] w-[380px]">
-            
+
             {/* Outer frame */}
             <div className="absolute inset-0 rounded-[2rem] border border-cyan-400/30 bg-cyan-400/[0.02]" />
 
