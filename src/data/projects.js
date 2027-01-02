@@ -1,6 +1,6 @@
 
-import placementTrackerImage from '../assets/placement-tracker.png'
-import edusafe360Image from '../assets/edusafe-360.png'
+import placementTrackerImage from '../assets/images/projects/placement-tracker.webp'
+import edusafe360Image from '../assets/images/projects/edusafe-360.webp'
 
 const projects = [
   {

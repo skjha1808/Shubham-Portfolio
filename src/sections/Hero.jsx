@@ -1,4 +1,5 @@
 import profile from '../data/profile'
+import OptimizedImage from '../components/ui/OptimizedImage'
 
 function Hero() {
   return (
@@ -55,33 +56,64 @@ function Hero() {
         </div>
 
         {/* Right Developer Card */}
-        <div className="hidden justify-center lg:flex">
-          <div className="relative h-[420px] w-[380px]">
+        <div className="flex justify-center">
 
-            {/* Outer frame */}
-            <div className="absolute inset-0 rounded-[2rem] border border-cyan-400/30 bg-cyan-400/[0.02]" />
+          {/* Outer Frame */}
+          <div className="group relative w-full max-w-[380px]">
 
-            {/* Inner frame */}
-            <div className="absolute inset-6 flex items-center justify-center rounded-[1.5rem] border border-white/10 bg-white/[0.015]">
-              <div className="text-center">
-                <p className="text-sm font-medium uppercase tracking-[0.4em] text-cyan-400">
-                  Developer
-                </p>
+            <div className="rounded-[2rem] bg-gradient-to-br from-cyan-400/50 via-cyan-400/10 to-cyan-400/30 p-[2px] shadow-[0_0_45px_rgba(34,211,238,0.10)] transition duration-500 group-hover:shadow-[0_0_55px_rgba(34,211,238,0.16)]">
 
-                <p className="mt-7 text-7xl font-bold tracking-tight text-white">
-                  SK
-                </p>
+              <div className="rounded-[calc(2rem-2px)] bg-[#080d12] p-5">
 
-                <p className="mt-6 text-sm text-gray-500">
-                  MERN · Backend · DSA
-                </p>
+                {/* Inner Frame */}
+                <div className="relative flex min-h-[390px] flex-col items-center justify-center rounded-[1.5rem] border border-cyan-400/30 bg-gradient-to-br from-white/[0.025] to-transparent px-3 py-9 shadow-inner">
+
+                  {/* Corner Accents */}
+                  <div className="absolute left-0 top-0 h-12 w-12 border-l-2 border-t-2 border-cyan-400" />
+
+                  <div className="absolute right-0 top-0 h-12 w-12 border-r-2 border-t-2 border-cyan-400" />
+
+                  <div className="absolute bottom-0 left-0 h-12 w-12 border-b-2 border-l-2 border-cyan-400" />
+
+                  <div className="absolute bottom-0 right-0 h-12 w-12 border-b-2 border-r-2 border-cyan-400" />
+
+                  {/* Top Label */}
+                  <div className="absolute left-1/2 top-0 z-20 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap bg-[#080d12] px-5">
+                    <p className="text-sm font-semibold uppercase tracking-[0.35em] text-cyan-400 sm:text-base">
+                      Developer
+                    </p>
+                  </div>
+
+                  {/* Bottom Label */}
+                  <div className="absolute bottom-0 left-1/2 z-20 -translate-x-1/2 translate-y-1/2 whitespace-nowrap bg-[#080d12] px-4">
+                    <p className="text-sm font-medium tracking-wide text-gray-300 sm:text-base">
+                      MERN · Backend · DSA
+                    </p>
+                  </div>
+
+                  {/* Image Glow */}
+                  <div className="absolute h-64 w-64 rounded-full bg-cyan-400/10 blur-[65px]" />
+
+                  {/* Profile Image */}
+                  <div className="relative z-10 rounded-[1.2rem] bg-gradient-to-br from-cyan-400/70 to-cyan-400/10 p-[2px] shadow-[0_0_30px_rgba(34,211,238,0.12)]">
+                    <OptimizedImage
+                      src="/images/profile/profile.webp"
+                      alt="Shubham Kumar"
+                      variant="profile"
+                      loading="eager"
+                      className="border border-black/40 shadow-xl"
+                    />
+                  </div>
+
+                </div>
               </div>
             </div>
 
-            {/* Decorative dots */}
-            <span className="absolute -right-2 top-12 h-4 w-4 rounded-full bg-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.7)]" />
+            {/* Decorative Dots */}
+            <span className="absolute -right-2 top-12 h-3.5 w-3.5 rounded-full border border-black bg-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.7)]" />
 
-            <span className="absolute -bottom-2 left-1/4 h-4 w-4 rounded-full bg-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.7)]" />
+            <span className="absolute -bottom-2 left-1/4 h-3.5 w-3.5 rounded-full border border-black bg-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.7)]" />
+
           </div>
         </div>
       </div>

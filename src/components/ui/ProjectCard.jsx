@@ -1,4 +1,6 @@
 
+import OptimizedImage from './OptimizedImage'
+
 function ProjectCard({ project, index }) {
   const isReversed = index % 2 === 1
 
@@ -11,11 +13,10 @@ function ProjectCard({ project, index }) {
       {/* Project Image / Placeholder */}
       <div className="flex min-h-[280px] items-center justify-center bg-white/[0.02] p-4">
         {project.image ? (
-          <img
+          <OptimizedImage
             src={project.image}
             alt={`${project.title} project preview`}
-            loading="lazy"
-            className="h-full max-h-[360px] w-full rounded-xl object-cover"
+            variant="project"
           />
         ) : (
           <div className="flex h-full min-h-[250px] w-full items-center justify-center rounded-xl border border-dashed border-white/10 bg-black/30">
